@@ -1,0 +1,1301 @@
+
+C:\Users\Electronic\AppData\Local\arduino\sketches\0C6E04945AB6155DB0DF0E846C58F24A/sketch_oct11a.ino.elf:     file format elf32-avr
+
+
+Disassembly of section .text:
+
+00000000 <__vectors>:
+__vectors():
+   0:	44 c0       	rjmp	.+136    	; 0x8a <__ctors_end>
+   2:	53 c0       	rjmp	.+166    	; 0xaa <__bad_interrupt>
+   4:	52 c0       	rjmp	.+164    	; 0xaa <__bad_interrupt>
+   6:	51 c0       	rjmp	.+162    	; 0xaa <__bad_interrupt>
+   8:	50 c0       	rjmp	.+160    	; 0xaa <__bad_interrupt>
+   a:	4f c0       	rjmp	.+158    	; 0xaa <__bad_interrupt>
+   c:	4e c0       	rjmp	.+156    	; 0xaa <__bad_interrupt>
+   e:	4d c0       	rjmp	.+154    	; 0xaa <__bad_interrupt>
+  10:	4c c0       	rjmp	.+152    	; 0xaa <__bad_interrupt>
+  12:	84 c1       	rjmp	.+776    	; 0x31c <__vector_9>
+  14:	4a c0       	rjmp	.+148    	; 0xaa <__bad_interrupt>
+  16:	49 c0       	rjmp	.+146    	; 0xaa <__bad_interrupt>
+  18:	48 c0       	rjmp	.+144    	; 0xaa <__bad_interrupt>
+  1a:	47 c0       	rjmp	.+142    	; 0xaa <__bad_interrupt>
+  1c:	46 c0       	rjmp	.+140    	; 0xaa <__bad_interrupt>
+  1e:	45 c0       	rjmp	.+138    	; 0xaa <__bad_interrupt>
+  20:	44 c0       	rjmp	.+136    	; 0xaa <__bad_interrupt>
+  22:	43 c0       	rjmp	.+134    	; 0xaa <__bad_interrupt>
+  24:	42 c0       	rjmp	.+132    	; 0xaa <__bad_interrupt>
+
+00000026 <__trampolines_end>:
+__trampolines_start():
+  26:	00 00       	nop
+  28:	00 00       	nop
+  2a:	37 00       	.word	0x0037	; ????
+  2c:	34 00       	.word	0x0034	; ????
+  2e:	31 00       	.word	0x0031	; ????
+
+00000030 <port_to_output_PGM>:
+  30:	00 00 00 00 38 00 35 00 32 00                       ....8.5.2.
+
+0000003a <port_to_input_PGM>:
+  3a:	00 00 00 00 36 00 33 00 30 00                       ....6.3.0.
+
+00000044 <digital_pin_to_port_PGM>:
+  44:	04 04 04 04 04 04 04 04 02 02 02 02 02 02 03 03     ................
+  54:	03 03 03 03 02 02 03                                .......
+
+0000005b <digital_pin_to_bit_mask_PGM>:
+  5b:	01 02 04 08 10 20 40 80 01 02 04 08 10 20 01 02     ..... @...... ..
+  6b:	04 08 10 20 40 80 40                                ... @.@
+
+00000072 <digital_pin_to_timer_PGM>:
+	...
+  7a:	00 04 05 07 00 00 00 00 00 00 00 00 00 00 00 00     ................
+
+0000008a <__ctors_end>:
+__dtors_end():
+  8a:	11 24       	eor	r1, r1
+  8c:	1f be       	out	0x3f, r1	; 63
+  8e:	cf e5       	ldi	r28, 0x5F	; 95
+  90:	d4 e0       	ldi	r29, 0x04	; 4
+  92:	de bf       	out	0x3e, r29	; 62
+  94:	cd bf       	out	0x3d, r28	; 61
+
+00000096 <__do_clear_bss>:
+__do_clear_bss():
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr4/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2441
+  96:	20 e0       	ldi	r18, 0x00	; 0
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr4/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2442
+  98:	a0 e6       	ldi	r26, 0x60	; 96
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr4/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2443
+  9a:	b0 e0       	ldi	r27, 0x00	; 0
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr4/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2444
+  9c:	01 c0       	rjmp	.+2      	; 0xa0 <.do_clear_bss_start>
+
+0000009e <.do_clear_bss_loop>:
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr4/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2446
+  9e:	1d 92       	st	X+, r1
+
+000000a0 <.do_clear_bss_start>:
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr4/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2448
+  a0:	a3 37       	cpi	r26, 0x73	; 115
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr4/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2449
+  a2:	b2 07       	cpc	r27, r18
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr4/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2450
+  a4:	e1 f7       	brne	.-8      	; 0x9e <.do_clear_bss_loop>
+.do_clear_bss_start():
+  a6:	84 d1       	rcall	.+776    	; 0x3b0 <main>
+  a8:	40 c2       	rjmp	.+1152   	; 0x52a <_exit>
+
+000000aa <__bad_interrupt>:
+__vector_1():
+  aa:	aa cf       	rjmp	.-172    	; 0x0 <__vectors>
+
+000000ac <turnOffPWM>:
+turnOffPWM():
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:77
+//
+//static inline void turnOffPWM(uint8_t timer) __attribute__ ((always_inline));
+//static inline void turnOffPWM(uint8_t timer)
+static void turnOffPWM(uint8_t timer)
+{
+  switch (timer)
+  ac:	85 30       	cpi	r24, 0x05	; 5
+  ae:	41 f0       	breq	.+16     	; 0xc0 <turnOffPWM+0x14>
+  b0:	87 30       	cpi	r24, 0x07	; 7
+  b2:	49 f0       	breq	.+18     	; 0xc6 <turnOffPWM+0x1a>
+  b4:	84 30       	cpi	r24, 0x04	; 4
+  b6:	51 f4       	brne	.+20     	; 0xcc <turnOffPWM+0x20>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:82
+  {
+    // Timer1
+    #if defined(TCCR1A) && defined(COM1A1)
+      case TIMER1A:
+        TCCR1A &= ~_BV(COM1A1);
+  b8:	8f b5       	in	r24, 0x2f	; 47
+  ba:	8f 77       	andi	r24, 0x7F	; 127
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:87
+        break;
+    #endif
+    #if defined(TCCR1A) && defined(COM1B1)
+      case TIMER1B:
+        TCCR1A &= ~_BV(COM1B1);
+  bc:	8f bd       	out	0x2f, r24	; 47
+  be:	08 95       	ret
+  c0:	8f b5       	in	r24, 0x2f	; 47
+  c2:	8f 7d       	andi	r24, 0xDF	; 223
+  c4:	fb cf       	rjmp	.-10     	; 0xbc <turnOffPWM+0x10>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:99
+    #endif
+    
+    // Timer2
+    #if defined(TCCR2) && defined(COM21)
+      case TIMER2:
+        TCCR2 &= ~_BV(COM21);
+  c6:	85 b5       	in	r24, 0x25	; 37
+  c8:	8f 7d       	andi	r24, 0xDF	; 223
+  ca:	85 bd       	out	0x25, r24	; 37
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:185
+      case TIMER0B:
+        TCCR0A &= ~_BV(COM0B1);
+        break;
+    #endif
+  }
+}
+  cc:	08 95       	ret
+
+000000ce <digitalRead>:
+digitalRead():
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:215
+
+  SREG = oldSREG;
+}
+
+int digitalRead(uint8_t pin)
+{
+  ce:	cf 93       	push	r28
+  d0:	df 93       	push	r29
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:216
+  uint8_t timer = digitalPinToTimer(pin);
+  d2:	28 2f       	mov	r18, r24
+  d4:	30 e0       	ldi	r19, 0x00	; 0
+  d6:	f9 01       	movw	r30, r18
+  d8:	ee 58       	subi	r30, 0x8E	; 142
+  da:	ff 4f       	sbci	r31, 0xFF	; 255
+  dc:	84 91       	lpm	r24, Z
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:217
+  uint8_t bit = digitalPinToBitMask(pin);
+  de:	f9 01       	movw	r30, r18
+  e0:	e5 5a       	subi	r30, 0xA5	; 165
+  e2:	ff 4f       	sbci	r31, 0xFF	; 255
+  e4:	d4 91       	lpm	r29, Z
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:218
+  uint8_t port = digitalPinToPort(pin);
+  e6:	f9 01       	movw	r30, r18
+  e8:	ec 5b       	subi	r30, 0xBC	; 188
+  ea:	ff 4f       	sbci	r31, 0xFF	; 255
+  ec:	c4 91       	lpm	r28, Z
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:220
+
+  if (port == NOT_A_PIN) return LOW;
+  ee:	cc 23       	and	r28, r28
+  f0:	99 f0       	breq	.+38     	; 0x118 <digitalRead+0x4a>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:224
+
+  // If the pin that support PWM output, we need to turn it off
+  // before getting a digital reading.
+  if (timer != NOT_ON_TIMER) turnOffPWM(timer);
+  f2:	81 11       	cpse	r24, r1
+  f4:	db df       	rcall	.-74     	; 0xac <turnOffPWM>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:226
+
+  if (*portInputRegister(port) & bit) return HIGH;
+  f6:	ec 2f       	mov	r30, r28
+  f8:	f0 e0       	ldi	r31, 0x00	; 0
+  fa:	ee 0f       	add	r30, r30
+  fc:	ff 1f       	adc	r31, r31
+  fe:	e6 5c       	subi	r30, 0xC6	; 198
+ 100:	ff 4f       	sbci	r31, 0xFF	; 255
+ 102:	a5 91       	lpm	r26, Z+
+ 104:	b4 91       	lpm	r27, Z
+ 106:	ec 91       	ld	r30, X
+ 108:	ed 23       	and	r30, r29
+ 10a:	81 e0       	ldi	r24, 0x01	; 1
+ 10c:	90 e0       	ldi	r25, 0x00	; 0
+ 10e:	09 f4       	brne	.+2      	; 0x112 <digitalRead+0x44>
+ 110:	80 e0       	ldi	r24, 0x00	; 0
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:228
+  return LOW;
+}
+ 112:	df 91       	pop	r29
+ 114:	cf 91       	pop	r28
+ 116:	08 95       	ret
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:220
+{
+  uint8_t timer = digitalPinToTimer(pin);
+  uint8_t bit = digitalPinToBitMask(pin);
+  uint8_t port = digitalPinToPort(pin);
+
+  if (port == NOT_A_PIN) return LOW;
+ 118:	80 e0       	ldi	r24, 0x00	; 0
+ 11a:	90 e0       	ldi	r25, 0x00	; 0
+ 11c:	fa cf       	rjmp	.-12     	; 0x112 <digitalRead+0x44>
+
+0000011e <digitalWrite>:
+digitalWrite():
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:188
+    #endif
+  }
+}
+
+void digitalWrite(uint8_t pin, uint8_t val)
+{
+ 11e:	1f 93       	push	r17
+ 120:	cf 93       	push	r28
+ 122:	df 93       	push	r29
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:189
+  uint8_t timer = digitalPinToTimer(pin);
+ 124:	28 2f       	mov	r18, r24
+ 126:	30 e0       	ldi	r19, 0x00	; 0
+ 128:	f9 01       	movw	r30, r18
+ 12a:	ee 58       	subi	r30, 0x8E	; 142
+ 12c:	ff 4f       	sbci	r31, 0xFF	; 255
+ 12e:	84 91       	lpm	r24, Z
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:190
+  uint8_t bit = digitalPinToBitMask(pin);
+ 130:	f9 01       	movw	r30, r18
+ 132:	e5 5a       	subi	r30, 0xA5	; 165
+ 134:	ff 4f       	sbci	r31, 0xFF	; 255
+ 136:	d4 91       	lpm	r29, Z
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:191
+  uint8_t port = digitalPinToPort(pin);
+ 138:	f9 01       	movw	r30, r18
+ 13a:	ec 5b       	subi	r30, 0xBC	; 188
+ 13c:	ff 4f       	sbci	r31, 0xFF	; 255
+ 13e:	c4 91       	lpm	r28, Z
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:194
+  volatile uint8_t *out;
+
+  if (port == NOT_A_PIN) return;
+ 140:	cc 23       	and	r28, r28
+ 142:	a1 f0       	breq	.+40     	; 0x16c <digitalWrite+0x4e>
+ 144:	16 2f       	mov	r17, r22
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:198
+
+  // If the pin that support PWM output, we need to turn it off
+  // before doing a digital write.
+  if (timer != NOT_ON_TIMER) turnOffPWM(timer);
+ 146:	81 11       	cpse	r24, r1
+ 148:	b1 df       	rcall	.-158    	; 0xac <turnOffPWM>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:200
+
+  out = portOutputRegister(port);
+ 14a:	ec 2f       	mov	r30, r28
+ 14c:	f0 e0       	ldi	r31, 0x00	; 0
+ 14e:	ee 0f       	add	r30, r30
+ 150:	ff 1f       	adc	r31, r31
+ 152:	e0 5d       	subi	r30, 0xD0	; 208
+ 154:	ff 4f       	sbci	r31, 0xFF	; 255
+ 156:	a5 91       	lpm	r26, Z+
+ 158:	b4 91       	lpm	r27, Z
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:202
+
+  uint8_t oldSREG = SREG;
+ 15a:	8f b7       	in	r24, 0x3f	; 63
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:203
+  cli();
+ 15c:	f8 94       	cli
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:206
+
+  if (val == LOW) {
+    *out &= ~bit;
+ 15e:	ec 91       	ld	r30, X
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:205
+  out = portOutputRegister(port);
+
+  uint8_t oldSREG = SREG;
+  cli();
+
+  if (val == LOW) {
+ 160:	11 11       	cpse	r17, r1
+ 162:	08 c0       	rjmp	.+16     	; 0x174 <digitalWrite+0x56>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:206
+    *out &= ~bit;
+ 164:	d0 95       	com	r29
+ 166:	de 23       	and	r29, r30
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:208
+  } else {
+    *out |= bit;
+ 168:	dc 93       	st	X, r29
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:211
+  }
+
+  SREG = oldSREG;
+ 16a:	8f bf       	out	0x3f, r24	; 63
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:212
+}
+ 16c:	df 91       	pop	r29
+ 16e:	cf 91       	pop	r28
+ 170:	1f 91       	pop	r17
+ 172:	08 95       	ret
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:208
+  cli();
+
+  if (val == LOW) {
+    *out &= ~bit;
+  } else {
+    *out |= bit;
+ 174:	de 2b       	or	r29, r30
+ 176:	f8 cf       	rjmp	.-16     	; 0x168 <digitalWrite+0x4a>
+
+00000178 <blinkLED(int, int) [clone .constprop.1]>:
+_Z8blinkLEDii.constprop.1():
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:90
+}
+
+// ------------------------------
+// Helper function: blink a LED with given interval
+// ------------------------------
+void blinkLED(int pin, int intervalMs) {
+ 178:	0f 93       	push	r16
+ 17a:	1f 93       	push	r17
+millis():
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:218
+}
+
+unsigned long millis()
+{
+  unsigned long m;
+  uint8_t oldSREG = SREG;
+ 17c:	2f b7       	in	r18, 0x3f	; 63
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:222
+
+  // disable interrupts while we read timer0_millis or we might get an
+  // inconsistent value (e.g. in the middle of a write to timer0_millis)
+  cli();
+ 17e:	f8 94       	cli
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:223
+  m = timer0_millis;
+ 180:	40 91 6b 00 	lds	r20, 0x006B	; 0x80006b <timer0_millis>
+ 184:	50 91 6c 00 	lds	r21, 0x006C	; 0x80006c <timer0_millis+0x1>
+ 188:	60 91 6d 00 	lds	r22, 0x006D	; 0x80006d <timer0_millis+0x2>
+ 18c:	70 91 6e 00 	lds	r23, 0x006E	; 0x80006e <timer0_millis+0x3>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:224
+  SREG = oldSREG;
+ 190:	2f bf       	out	0x3f, r18	; 63
+_Z8blinkLEDii.constprop.1():
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:91
+  if (millis() - lastBlink > intervalMs) {
+ 192:	00 91 6f 00 	lds	r16, 0x006F	; 0x80006f <lastBlink>
+ 196:	10 91 70 00 	lds	r17, 0x0070	; 0x800070 <lastBlink+0x1>
+ 19a:	20 91 71 00 	lds	r18, 0x0071	; 0x800071 <lastBlink+0x2>
+ 19e:	30 91 72 00 	lds	r19, 0x0072	; 0x800072 <lastBlink+0x3>
+ 1a2:	40 1b       	sub	r20, r16
+ 1a4:	51 0b       	sbc	r21, r17
+ 1a6:	62 0b       	sbc	r22, r18
+ 1a8:	73 0b       	sbc	r23, r19
+ 1aa:	09 2e       	mov	r0, r25
+ 1ac:	00 0c       	add	r0, r0
+ 1ae:	aa 0b       	sbc	r26, r26
+ 1b0:	bb 0b       	sbc	r27, r27
+ 1b2:	84 17       	cp	r24, r20
+ 1b4:	95 07       	cpc	r25, r21
+ 1b6:	a6 07       	cpc	r26, r22
+ 1b8:	b7 07       	cpc	r27, r23
+ 1ba:	d8 f4       	brcc	.+54     	; 0x1f2 <blinkLED(int, int) [clone .constprop.1]+0x7a>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:92
+    strobeState = !strobeState;
+ 1bc:	60 91 6a 00 	lds	r22, 0x006A	; 0x80006a <strobeState>
+ 1c0:	81 e0       	ldi	r24, 0x01	; 1
+ 1c2:	68 27       	eor	r22, r24
+ 1c4:	60 93 6a 00 	sts	0x006A, r22	; 0x80006a <strobeState>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:93
+    digitalWrite(pin, strobeState);
+ 1c8:	84 e0       	ldi	r24, 0x04	; 4
+ 1ca:	a9 df       	rcall	.-174    	; 0x11e <digitalWrite>
+millis():
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:218
+}
+
+unsigned long millis()
+{
+  unsigned long m;
+  uint8_t oldSREG = SREG;
+ 1cc:	2f b7       	in	r18, 0x3f	; 63
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:222
+
+  // disable interrupts while we read timer0_millis or we might get an
+  // inconsistent value (e.g. in the middle of a write to timer0_millis)
+  cli();
+ 1ce:	f8 94       	cli
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:223
+  m = timer0_millis;
+ 1d0:	80 91 6b 00 	lds	r24, 0x006B	; 0x80006b <timer0_millis>
+ 1d4:	90 91 6c 00 	lds	r25, 0x006C	; 0x80006c <timer0_millis+0x1>
+ 1d8:	a0 91 6d 00 	lds	r26, 0x006D	; 0x80006d <timer0_millis+0x2>
+ 1dc:	b0 91 6e 00 	lds	r27, 0x006E	; 0x80006e <timer0_millis+0x3>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:224
+  SREG = oldSREG;
+ 1e0:	2f bf       	out	0x3f, r18	; 63
+_Z8blinkLEDii.constprop.1():
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:94
+    lastBlink = millis();
+ 1e2:	80 93 6f 00 	sts	0x006F, r24	; 0x80006f <lastBlink>
+ 1e6:	90 93 70 00 	sts	0x0070, r25	; 0x800070 <lastBlink+0x1>
+ 1ea:	a0 93 71 00 	sts	0x0071, r26	; 0x800071 <lastBlink+0x2>
+ 1ee:	b0 93 72 00 	sts	0x0072, r27	; 0x800072 <lastBlink+0x3>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:96
+  }
+}
+ 1f2:	1f 91       	pop	r17
+ 1f4:	0f 91       	pop	r16
+ 1f6:	08 95       	ret
+
+000001f8 <pinMode>:
+pinMode():
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:30
+#define ARDUINO_MAIN
+#include "wiring_private.h"
+#include "pins_arduino.h"
+
+void pinMode(uint8_t pin, uint8_t mode)
+{
+ 1f8:	cf 93       	push	r28
+ 1fa:	df 93       	push	r29
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:31
+  uint8_t bit = digitalPinToBitMask(pin);
+ 1fc:	90 e0       	ldi	r25, 0x00	; 0
+ 1fe:	fc 01       	movw	r30, r24
+ 200:	e5 5a       	subi	r30, 0xA5	; 165
+ 202:	ff 4f       	sbci	r31, 0xFF	; 255
+ 204:	24 91       	lpm	r18, Z
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:32
+  uint8_t port = digitalPinToPort(pin);
+ 206:	8c 5b       	subi	r24, 0xBC	; 188
+ 208:	9f 4f       	sbci	r25, 0xFF	; 255
+ 20a:	fc 01       	movw	r30, r24
+ 20c:	84 91       	lpm	r24, Z
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:35
+  volatile uint8_t *reg, *out;
+
+  if (port == NOT_A_PIN) return;
+ 20e:	88 23       	and	r24, r24
+ 210:	c9 f0       	breq	.+50     	; 0x244 <pinMode+0x4c>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:38
+
+  // JWS: can I let the optimizer do this?
+  reg = portModeRegister(port);
+ 212:	90 e0       	ldi	r25, 0x00	; 0
+ 214:	88 0f       	add	r24, r24
+ 216:	99 1f       	adc	r25, r25
+ 218:	fc 01       	movw	r30, r24
+ 21a:	ea 5d       	subi	r30, 0xDA	; 218
+ 21c:	ff 4f       	sbci	r31, 0xFF	; 255
+ 21e:	a5 91       	lpm	r26, Z+
+ 220:	b4 91       	lpm	r27, Z
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:39
+  out = portOutputRegister(port);
+ 222:	fc 01       	movw	r30, r24
+ 224:	e0 5d       	subi	r30, 0xD0	; 208
+ 226:	ff 4f       	sbci	r31, 0xFF	; 255
+ 228:	c5 91       	lpm	r28, Z+
+ 22a:	d4 91       	lpm	r29, Z
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:41
+
+  if (mode == INPUT) { 
+ 22c:	61 11       	cpse	r22, r1
+ 22e:	0d c0       	rjmp	.+26     	; 0x24a <pinMode+0x52>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:42
+    uint8_t oldSREG = SREG;
+ 230:	9f b7       	in	r25, 0x3f	; 63
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:43
+    cli();
+ 232:	f8 94       	cli
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:44
+    *reg &= ~bit;
+ 234:	8c 91       	ld	r24, X
+ 236:	20 95       	com	r18
+ 238:	82 23       	and	r24, r18
+ 23a:	8c 93       	st	X, r24
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:45
+    *out &= ~bit;
+ 23c:	88 81       	ld	r24, Y
+ 23e:	28 23       	and	r18, r24
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:51
+    SREG = oldSREG;
+  } else if (mode == INPUT_PULLUP) {
+    uint8_t oldSREG = SREG;
+    cli();
+    *reg &= ~bit;
+    *out |= bit;
+ 240:	28 83       	st	Y, r18
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:52
+    SREG = oldSREG;
+ 242:	9f bf       	out	0x3f, r25	; 63
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:59
+    uint8_t oldSREG = SREG;
+    cli();
+    *reg |= bit;
+    SREG = oldSREG;
+  }
+}
+ 244:	df 91       	pop	r29
+ 246:	cf 91       	pop	r28
+ 248:	08 95       	ret
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:47
+    uint8_t oldSREG = SREG;
+    cli();
+    *reg &= ~bit;
+    *out &= ~bit;
+    SREG = oldSREG;
+  } else if (mode == INPUT_PULLUP) {
+ 24a:	62 30       	cpi	r22, 0x02	; 2
+ 24c:	51 f4       	brne	.+20     	; 0x262 <pinMode+0x6a>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:48
+    uint8_t oldSREG = SREG;
+ 24e:	9f b7       	in	r25, 0x3f	; 63
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:49
+    cli();
+ 250:	f8 94       	cli
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:50
+    *reg &= ~bit;
+ 252:	3c 91       	ld	r19, X
+ 254:	82 2f       	mov	r24, r18
+ 256:	80 95       	com	r24
+ 258:	83 23       	and	r24, r19
+ 25a:	8c 93       	st	X, r24
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:51
+    *out |= bit;
+ 25c:	e8 81       	ld	r30, Y
+ 25e:	2e 2b       	or	r18, r30
+ 260:	ef cf       	rjmp	.-34     	; 0x240 <pinMode+0x48>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:54
+    SREG = oldSREG;
+  } else {
+    uint8_t oldSREG = SREG;
+ 262:	8f b7       	in	r24, 0x3f	; 63
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:55
+    cli();
+ 264:	f8 94       	cli
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:56
+    *reg |= bit;
+ 266:	ec 91       	ld	r30, X
+ 268:	2e 2b       	or	r18, r30
+ 26a:	2c 93       	st	X, r18
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_digital.c:57
+    SREG = oldSREG;
+ 26c:	8f bf       	out	0x3f, r24	; 63
+ 26e:	ea cf       	rjmp	.-44     	; 0x244 <pinMode+0x4c>
+
+00000270 <micros>:
+micros():
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:237
+  unsigned char f; // temporary storage for millis fraction counter
+  unsigned char q = 0; // record whether an overflow is flagged
+#endif
+  // t will be the number where the timer0 counter stopped
+  uint8_t t;
+  uint8_t oldSREG = SREG;
+ 270:	3f b7       	in	r19, 0x3f	; 63
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:240
+
+  // Stop all interrupts
+  cli();
+ 272:	f8 94       	cli
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:247
+#ifdef CORRECT_EXACT_MICROS
+  // combine exact millisec and 8usec counters
+  m = timer0_millis;
+  f = timer0_fract;
+#else
+  m = timer0_overflow_count;
+ 274:	80 91 66 00 	lds	r24, 0x0066	; 0x800066 <timer0_overflow_count>
+ 278:	90 91 67 00 	lds	r25, 0x0067	; 0x800067 <timer0_overflow_count+0x1>
+ 27c:	a0 91 68 00 	lds	r26, 0x0068	; 0x800068 <timer0_overflow_count+0x2>
+ 280:	b0 91 69 00 	lds	r27, 0x0069	; 0x800069 <timer0_overflow_count+0x3>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:252
+#endif
+
+  // TCNT0 : The Timer Counter Register
+#if defined(TCNT0)
+  t = TCNT0;
+ 284:	22 b7       	in	r18, 0x32	; 50
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:268
+    m++;
+#else
+    q = 1;
+#endif
+#else
+  if ((TIFR & _BV(TOV0)) && (t < 255))
+ 286:	08 b6       	in	r0, 0x38	; 56
+ 288:	00 fe       	sbrs	r0, 0
+ 28a:	05 c0       	rjmp	.+10     	; 0x296 <micros+0x26>
+ 28c:	2f 3f       	cpi	r18, 0xFF	; 255
+ 28e:	19 f0       	breq	.+6      	; 0x296 <micros+0x26>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:270
+#ifndef CORRECT_EXACT_MICROS
+    m++;
+ 290:	01 96       	adiw	r24, 0x01	; 1
+ 292:	a1 1d       	adc	r26, r1
+ 294:	b1 1d       	adc	r27, r1
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:276
+#else
+    q = 1;
+#endif
+#endif
+  // Restore SREG
+  SREG = oldSREG;
+ 296:	3f bf       	out	0x3f, r19	; 63
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:292
+      ((t * MICROSECONDS_PER_TIMER0_OVERFLOW) >> 8);
+  return q ? m + MICROSECONDS_PER_TIMER0_OVERFLOW : m;
+#elif 1
+  /* All power-of-two Megahertz frequencies enter here, as well as 12.8 MHz.
+     We only end up here if right shift before multiplication is exact. */
+  return ((m << 8) + t) * (MICROSECONDS_PER_TIMER0_OVERFLOW >> 8);
+ 298:	ba 2f       	mov	r27, r26
+ 29a:	a9 2f       	mov	r26, r25
+ 29c:	98 2f       	mov	r25, r24
+ 29e:	88 27       	eor	r24, r24
+ 2a0:	bc 01       	movw	r22, r24
+ 2a2:	cd 01       	movw	r24, r26
+ 2a4:	62 0f       	add	r22, r18
+ 2a6:	71 1d       	adc	r23, r1
+ 2a8:	81 1d       	adc	r24, r1
+ 2aa:	91 1d       	adc	r25, r1
+ 2ac:	43 e0       	ldi	r20, 0x03	; 3
+ 2ae:	66 0f       	add	r22, r22
+ 2b0:	77 1f       	adc	r23, r23
+ 2b2:	88 1f       	adc	r24, r24
+ 2b4:	99 1f       	adc	r25, r25
+ 2b6:	4a 95       	dec	r20
+ 2b8:	d1 f7       	brne	.-12     	; 0x2ae <micros+0x3e>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:393
+  // m & t are multiplied by 4 (since it was already multiplied by 256)
+  // t is multiplied by 4
+  return ((m << 8) + t) * (64 / clockCyclesPerMicrosecond());
+#endif
+#endif // 0
+}
+ 2ba:	08 95       	ret
+
+000002bc <delay>:
+delay():
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:396
+
+void delay(unsigned long ms)
+{
+ 2bc:	8f 92       	push	r8
+ 2be:	9f 92       	push	r9
+ 2c0:	af 92       	push	r10
+ 2c2:	bf 92       	push	r11
+ 2c4:	cf 92       	push	r12
+ 2c6:	df 92       	push	r13
+ 2c8:	ef 92       	push	r14
+ 2ca:	ff 92       	push	r15
+ 2cc:	4b 01       	movw	r8, r22
+ 2ce:	5c 01       	movw	r10, r24
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:397
+  unsigned long start = micros();
+ 2d0:	cf df       	rcall	.-98     	; 0x270 <micros>
+ 2d2:	6b 01       	movw	r12, r22
+ 2d4:	7c 01       	movw	r14, r24
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:401
+
+  while (ms > 0UL) {
+    yield();
+    while (ms > 0UL && (micros() - start) >= 1000UL) {
+ 2d6:	cc df       	rcall	.-104    	; 0x270 <micros>
+ 2d8:	6c 19       	sub	r22, r12
+ 2da:	7d 09       	sbc	r23, r13
+ 2dc:	8e 09       	sbc	r24, r14
+ 2de:	9f 09       	sbc	r25, r15
+ 2e0:	68 3e       	cpi	r22, 0xE8	; 232
+ 2e2:	73 40       	sbci	r23, 0x03	; 3
+ 2e4:	81 05       	cpc	r24, r1
+ 2e6:	91 05       	cpc	r25, r1
+ 2e8:	b0 f3       	brcs	.-20     	; 0x2d6 <delay+0x1a>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:402
+      ms--;
+ 2ea:	21 e0       	ldi	r18, 0x01	; 1
+ 2ec:	82 1a       	sub	r8, r18
+ 2ee:	91 08       	sbc	r9, r1
+ 2f0:	a1 08       	sbc	r10, r1
+ 2f2:	b1 08       	sbc	r11, r1
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:403
+      start += 1000UL;
+ 2f4:	88 ee       	ldi	r24, 0xE8	; 232
+ 2f6:	c8 0e       	add	r12, r24
+ 2f8:	83 e0       	ldi	r24, 0x03	; 3
+ 2fa:	d8 1e       	adc	r13, r24
+ 2fc:	e1 1c       	adc	r14, r1
+ 2fe:	f1 1c       	adc	r15, r1
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:401
+{
+  unsigned long start = micros();
+
+  while (ms > 0UL) {
+    yield();
+    while (ms > 0UL && (micros() - start) >= 1000UL) {
+ 300:	81 14       	cp	r8, r1
+ 302:	91 04       	cpc	r9, r1
+ 304:	a1 04       	cpc	r10, r1
+ 306:	b1 04       	cpc	r11, r1
+ 308:	31 f7       	brne	.-52     	; 0x2d6 <delay+0x1a>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:406
+      ms--;
+      start += 1000UL;
+    }
+  }
+}
+ 30a:	ff 90       	pop	r15
+ 30c:	ef 90       	pop	r14
+ 30e:	df 90       	pop	r13
+ 310:	cf 90       	pop	r12
+ 312:	bf 90       	pop	r11
+ 314:	af 90       	pop	r10
+ 316:	9f 90       	pop	r9
+ 318:	8f 90       	pop	r8
+ 31a:	08 95       	ret
+
+0000031c <__vector_9>:
+__vector_9():
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:159
+#if defined(__AVR_ATtiny24__) || defined(__AVR_ATtiny44__) || defined(__AVR_ATtiny84__)
+ISR(TIM0_OVF_vect)
+#else
+ISR(TIMER0_OVF_vect)
+#endif
+{
+ 31c:	1f 92       	push	r1
+ 31e:	0f 92       	push	r0
+ 320:	0f b6       	in	r0, 0x3f	; 63
+ 322:	0f 92       	push	r0
+ 324:	11 24       	eor	r1, r1
+ 326:	2f 93       	push	r18
+ 328:	3f 93       	push	r19
+ 32a:	8f 93       	push	r24
+ 32c:	9f 93       	push	r25
+ 32e:	af 93       	push	r26
+ 330:	bf 93       	push	r27
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:167
+  static unsigned char timer0_exact = 0;
+#endif
+
+  // copy these to local variables so they can be stored in registers
+  // (volatile variables must be read from memory on every access, so this saves time)
+  unsigned long m = timer0_millis;
+ 332:	80 91 6b 00 	lds	r24, 0x006B	; 0x80006b <timer0_millis>
+ 336:	90 91 6c 00 	lds	r25, 0x006C	; 0x80006c <timer0_millis+0x1>
+ 33a:	a0 91 6d 00 	lds	r26, 0x006D	; 0x80006d <timer0_millis+0x2>
+ 33e:	b0 91 6e 00 	lds	r27, 0x006E	; 0x80006e <timer0_millis+0x3>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:168
+  unsigned char f = timer0_fract;
+ 342:	30 91 65 00 	lds	r19, 0x0065	; 0x800065 <timer0_fract>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:170
+
+  f += FRACT_INC FRACT_INC_PLUS;
+ 346:	26 e0       	ldi	r18, 0x06	; 6
+ 348:	23 0f       	add	r18, r19
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:200
+    ++f;
+  }
+#endif
+#endif // CORRECT_EXACT_MILLIS
+
+  if (f >= FRACT_MAX) {
+ 34a:	2d 37       	cpi	r18, 0x7D	; 125
+ 34c:	68 f1       	brcs	.+90     	; 0x3a8 <__vector_9+0x8c>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:201
+    f -= FRACT_MAX;
+ 34e:	29 e8       	ldi	r18, 0x89	; 137
+ 350:	23 0f       	add	r18, r19
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:202
+    m += MILLIS_INC + 1;
+ 352:	03 96       	adiw	r24, 0x03	; 3
+ 354:	a1 1d       	adc	r26, r1
+ 356:	b1 1d       	adc	r27, r1
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:208
+  }
+  else {
+    m += MILLIS_INC;
+  }
+
+  timer0_fract = f;
+ 358:	20 93 65 00 	sts	0x0065, r18	; 0x800065 <timer0_fract>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:209
+  timer0_millis = m;
+ 35c:	80 93 6b 00 	sts	0x006B, r24	; 0x80006b <timer0_millis>
+ 360:	90 93 6c 00 	sts	0x006C, r25	; 0x80006c <timer0_millis+0x1>
+ 364:	a0 93 6d 00 	sts	0x006D, r26	; 0x80006d <timer0_millis+0x2>
+ 368:	b0 93 6e 00 	sts	0x006E, r27	; 0x80006e <timer0_millis+0x3>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:211
+#ifndef CORRECT_EXACT_MICROS
+  timer0_overflow_count++;
+ 36c:	80 91 66 00 	lds	r24, 0x0066	; 0x800066 <timer0_overflow_count>
+ 370:	90 91 67 00 	lds	r25, 0x0067	; 0x800067 <timer0_overflow_count+0x1>
+ 374:	a0 91 68 00 	lds	r26, 0x0068	; 0x800068 <timer0_overflow_count+0x2>
+ 378:	b0 91 69 00 	lds	r27, 0x0069	; 0x800069 <timer0_overflow_count+0x3>
+ 37c:	01 96       	adiw	r24, 0x01	; 1
+ 37e:	a1 1d       	adc	r26, r1
+ 380:	b1 1d       	adc	r27, r1
+ 382:	80 93 66 00 	sts	0x0066, r24	; 0x800066 <timer0_overflow_count>
+ 386:	90 93 67 00 	sts	0x0067, r25	; 0x800067 <timer0_overflow_count+0x1>
+ 38a:	a0 93 68 00 	sts	0x0068, r26	; 0x800068 <timer0_overflow_count+0x2>
+ 38e:	b0 93 69 00 	sts	0x0069, r27	; 0x800069 <timer0_overflow_count+0x3>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:213
+#endif
+}
+ 392:	bf 91       	pop	r27
+ 394:	af 91       	pop	r26
+ 396:	9f 91       	pop	r25
+ 398:	8f 91       	pop	r24
+ 39a:	3f 91       	pop	r19
+ 39c:	2f 91       	pop	r18
+ 39e:	0f 90       	pop	r0
+ 3a0:	0f be       	out	0x3f, r0	; 63
+ 3a2:	0f 90       	pop	r0
+ 3a4:	1f 90       	pop	r1
+ 3a6:	18 95       	reti
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:205
+  if (f >= FRACT_MAX) {
+    f -= FRACT_MAX;
+    m += MILLIS_INC + 1;
+  }
+  else {
+    m += MILLIS_INC;
+ 3a8:	02 96       	adiw	r24, 0x02	; 2
+ 3aa:	a1 1d       	adc	r26, r1
+ 3ac:	b1 1d       	adc	r27, r1
+ 3ae:	d4 cf       	rjmp	.-88     	; 0x358 <__vector_9+0x3c>
+
+000003b0 <main>:
+main():
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:945
+
+void init()
+{
+  // this needs to be called before setup() or some functions won't
+  // work there
+  sei();
+ 3b0:	78 94       	sei
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:966
+#if defined(__AVR_ATmega64__) || defined(__AVR_ATmega128__)
+  // CPU specific: different values for the ATmega64/128
+  TCCR0 |= _BV(WGM01) | _BV(WGM00) | _BV(CS02);
+#elif defined(TCCR0) && defined(CS01) && defined(CS00)
+  // This combination is for the ATmega8535, ATmega8, ATmega16, ATmega32, ATmega8515, ATmega162
+  TCCR0 |= _BV(CS01) | _BV(CS00);
+ 3b2:	83 b7       	in	r24, 0x33	; 51
+ 3b4:	83 60       	ori	r24, 0x03	; 3
+ 3b6:	83 bf       	out	0x33, r24	; 51
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:982
+  #error Timer 0 prescale factor 64 not set correctly
+#endif
+
+// Enable timer 0 overflow interrupt
+#if defined(TIMSK) && defined(TOIE0)
+  TIMSK |= _BV(TOIE0);
+ 3b8:	89 b7       	in	r24, 0x39	; 57
+ 3ba:	81 60       	ori	r24, 0x01	; 1
+ 3bc:	89 bf       	out	0x39, r24	; 57
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:995
+// this is better for motors as it ensures an even waveform
+// note, however, that fast pwm mode can achieve a frequency of up
+// 8 MHz (with a 16 MHz clock) at 50% duty cycle
+
+#if defined(TCCR1B) && defined(CS11) && defined(CS10)
+  TCCR1B = _BV(CS11); // Set timer 1 prescale factor to 64
+ 3be:	82 e0       	ldi	r24, 0x02	; 2
+ 3c0:	8e bd       	out	0x2e, r24	; 46
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:997
+#if F_CPU >= 8000000L
+  TCCR1B |= _BV(CS10);
+ 3c2:	8e b5       	in	r24, 0x2e	; 46
+ 3c4:	81 60       	ori	r24, 0x01	; 1
+ 3c6:	8e bd       	out	0x2e, r24	; 46
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:1006
+#if F_CPU >= 8000000L
+  TCCR1 |= _BV(CS10);
+#endif
+#endif
+#if defined(TCCR1A) && defined(WGM10)
+  TCCR1A |= _BV(WGM10); // Put timer 1 in 8-bit phase correct pwm mode
+ 3c8:	8f b5       	in	r24, 0x2f	; 47
+ 3ca:	81 60       	ori	r24, 0x01	; 1
+ 3cc:	8f bd       	out	0x2f, r24	; 47
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:1011
+#endif
+
+// Set timer 2 prescale factor to 64
+#if defined(TCCR2) && defined(CS22)
+  TCCR2 |= _BV(CS22);
+ 3ce:	85 b5       	in	r24, 0x25	; 37
+ 3d0:	84 60       	ori	r24, 0x04	; 4
+ 3d2:	85 bd       	out	0x25, r24	; 37
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:1020
+  TCCR2A |= _BV(CS22);
+#endif
+
+// Configure timer 2 for phase correct pwm (8-bit)
+#if defined(TCCR2) && defined(WGM20)
+  TCCR2 |= _BV(WGM20);
+ 3d4:	85 b5       	in	r24, 0x25	; 37
+ 3d6:	80 64       	ori	r24, 0x40	; 64
+ 3d8:	85 bd       	out	0x25, r24	; 37
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:1052
+#if defined(ADCSRA)
+  // set a2d prescaler so we are inside the desired 50-200 KHz range.
+  #if F_CPU >= 16000000 // 16 MHz / 128 = 125 KHz
+    ADCSRA = _BV(ADPS2) | _BV(ADPS1) | _BV(ADPS0) | _BV(ADEN);
+  #elif F_CPU >= 8000000 // 8 MHz / 64 = 125 KHz
+    ADCSRA = _BV(ADPS2) | _BV(ADPS1) | _BV(ADEN);
+ 3da:	86 e8       	ldi	r24, 0x86	; 134
+ 3dc:	86 b9       	out	0x06, r24	; 6
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:1068
+
+  // The bootloader connects pins 0 and 1 to the USART; disconnect them
+  // here so they can be used as normal digital i/o; they will be
+  // reconnected in Serial.begin()
+#if defined(UCSRB)
+  UCSRB = 0;
+ 3de:	1a b8       	out	0x0a, r1	; 10
+setup():
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:26
+unsigned long lastBlink = 0;
+bool strobeState = false;
+
+// ------------------------------
+void setup() {
+  pinMode(LED_STROBE, OUTPUT);
+ 3e0:	61 e0       	ldi	r22, 0x01	; 1
+ 3e2:	84 e0       	ldi	r24, 0x04	; 4
+ 3e4:	09 df       	rcall	.-494    	; 0x1f8 <pinMode>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:27
+  pinMode(LED_HEART, OUTPUT);
+ 3e6:	61 e0       	ldi	r22, 0x01	; 1
+ 3e8:	8c e0       	ldi	r24, 0x0C	; 12
+ 3ea:	06 df       	rcall	.-500    	; 0x1f8 <pinMode>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:28
+  pinMode(BUZZER, OUTPUT);
+ 3ec:	61 e0       	ldi	r22, 0x01	; 1
+ 3ee:	8b e0       	ldi	r24, 0x0B	; 11
+ 3f0:	03 df       	rcall	.-506    	; 0x1f8 <pinMode>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:29
+  pinMode(TEST_BUTTON, INPUT_PULLUP);
+ 3f2:	62 e0       	ldi	r22, 0x02	; 2
+ 3f4:	80 e1       	ldi	r24, 0x10	; 16
+ 3f6:	00 df       	rcall	.-512    	; 0x1f8 <pinMode>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:30
+  pinMode(SENSOR_DIGITAL, INPUT);
+ 3f8:	60 e0       	ldi	r22, 0x00	; 0
+ 3fa:	81 e1       	ldi	r24, 0x11	; 17
+ 3fc:	fd de       	rcall	.-518    	; 0x1f8 <pinMode>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:32
+
+  digitalWrite(LED_STROBE, LOW);
+ 3fe:	60 e0       	ldi	r22, 0x00	; 0
+ 400:	84 e0       	ldi	r24, 0x04	; 4
+ 402:	8d de       	rcall	.-742    	; 0x11e <digitalWrite>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:33
+  digitalWrite(LED_HEART, LOW);
+ 404:	60 e0       	ldi	r22, 0x00	; 0
+ 406:	8c e0       	ldi	r24, 0x0C	; 12
+ 408:	8a de       	rcall	.-748    	; 0x11e <digitalWrite>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:34
+  digitalWrite(BUZZER, LOW);
+ 40a:	60 e0       	ldi	r22, 0x00	; 0
+ 40c:	8b e0       	ldi	r24, 0x0B	; 11
+ 40e:	87 de       	rcall	.-754    	; 0x11e <digitalWrite>
+ 410:	c5 e0       	ldi	r28, 0x05	; 5
+ 412:	d0 e0       	ldi	r29, 0x00	; 0
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:38
+
+  // --- Startup Ignore Delay (5 seconds) ---
+  for (int i = 0; i < 5; i++) {
+    digitalWrite(LED_HEART, HIGH);
+ 414:	61 e0       	ldi	r22, 0x01	; 1
+ 416:	8c e0       	ldi	r24, 0x0C	; 12
+ 418:	82 de       	rcall	.-764    	; 0x11e <digitalWrite>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:39
+    delay(250);
+ 41a:	6a ef       	ldi	r22, 0xFA	; 250
+ 41c:	70 e0       	ldi	r23, 0x00	; 0
+ 41e:	80 e0       	ldi	r24, 0x00	; 0
+ 420:	90 e0       	ldi	r25, 0x00	; 0
+ 422:	4c df       	rcall	.-360    	; 0x2bc <delay>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:40
+    digitalWrite(LED_HEART, LOW);
+ 424:	60 e0       	ldi	r22, 0x00	; 0
+ 426:	8c e0       	ldi	r24, 0x0C	; 12
+ 428:	7a de       	rcall	.-780    	; 0x11e <digitalWrite>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:41
+    delay(750);
+ 42a:	6e ee       	ldi	r22, 0xEE	; 238
+ 42c:	72 e0       	ldi	r23, 0x02	; 2
+ 42e:	80 e0       	ldi	r24, 0x00	; 0
+ 430:	90 e0       	ldi	r25, 0x00	; 0
+ 432:	44 df       	rcall	.-376    	; 0x2bc <delay>
+ 434:	21 97       	sbiw	r28, 0x01	; 1
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:37
+  digitalWrite(LED_STROBE, LOW);
+  digitalWrite(LED_HEART, LOW);
+  digitalWrite(BUZZER, LOW);
+
+  // --- Startup Ignore Delay (5 seconds) ---
+  for (int i = 0; i < 5; i++) {
+ 436:	71 f7       	brne	.-36     	; 0x414 <__LOCK_REGION_LENGTH__+0x14>
+analogRead():
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_analog.c:68
+  
+  // set the analog reference (high two bits of ADMUX) and select the
+  // channel (low 4 bits).  this also sets ADLAR (left-adjust result)
+  // to 0 (the default).
+#if defined(ADMUX)
+  ADMUX = (analog_reference << 6) | (pin & 0x07);
+ 438:	80 e4       	ldi	r24, 0x40	; 64
+ 43a:	f8 2e       	mov	r15, r24
+main():
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/main.cpp:47
+  
+  setup();
+    
+  for (;;) {
+    loop();
+    if (serialEventRun) serialEventRun();
+ 43c:	00 e0       	ldi	r16, 0x00	; 0
+ 43e:	10 e0       	ldi	r17, 0x00	; 0
+loop():
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:59
+  }
+
+  // --- Emergency detection (irreversible) ---
+  if (!emergencyMode) {
+    if (analogValue >= FULL_THRESHOLD || digitalValue == LOW) {
+      emergencyMode = true;
+ 440:	ee 24       	eor	r14, r14
+ 442:	e3 94       	inc	r14
+analogRead():
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_analog.c:68
+ 444:	f7 b8       	out	0x07, r15	; 7
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_analog.c:76
+  // without a delay, we seem to read from the wrong channel
+  //delay(1);
+
+#if defined(ADCSRA) && defined(ADC)
+  // start the conversion
+  ADCSRA |= _BV(ADSC);
+ 446:	36 9a       	sbi	0x06, 6	; 6
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_analog.c:79
+
+  // ADSC is cleared when the conversion finishes
+  while (ADCSRA & _BV(ADSC)) {};
+ 448:	36 99       	sbic	0x06, 6	; 6
+ 44a:	fe cf       	rjmp	.-4      	; 0x448 <__LOCK_REGION_LENGTH__+0x48>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring_analog.c:83
+
+  // ADC macro takes care of reading ADC register.
+ 	// avr-gcc implements the proper reading order: ADCL is read first.
+ 	return ADC;
+ 44c:	c4 b1       	in	r28, 0x04	; 4
+ 44e:	d5 b1       	in	r29, 0x05	; 5
+loop():
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:48
+}
+
+// ------------------------------
+void loop() {
+  int analogValue = analogRead(SENSOR_ANALOG);
+  int digitalValue = digitalRead(SENSOR_DIGITAL);
+ 450:	81 e1       	ldi	r24, 0x11	; 17
+ 452:	3d de       	rcall	.-902    	; 0xce <digitalRead>
+ 454:	6c 01       	movw	r12, r24
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:49
+  bool testPressed = (digitalRead(TEST_BUTTON) == LOW);
+ 456:	80 e1       	ldi	r24, 0x10	; 16
+ 458:	3a de       	rcall	.-908    	; 0xce <digitalRead>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:52
+
+  // --- Simulate emergency with test button ---
+  if (testPressed) {
+ 45a:	89 2b       	or	r24, r25
+ 45c:	11 f4       	brne	.+4      	; 0x462 <__stack+0x3>
+ 45e:	ce ee       	ldi	r28, 0xEE	; 238
+ 460:	d2 e0       	ldi	r29, 0x02	; 2
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:57
+    analogValue = FULL_THRESHOLD + 50;
+  }
+
+  // --- Emergency detection (irreversible) ---
+  if (!emergencyMode) {
+ 462:	80 91 64 00 	lds	r24, 0x0064	; 0x800064 <emergencyMode>
+ 466:	81 11       	cpse	r24, r1
+ 468:	08 c0       	rjmp	.+16     	; 0x47a <__stack+0x1b>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:58
+    if (analogValue >= FULL_THRESHOLD || digitalValue == LOW) {
+ 46a:	cc 3b       	cpi	r28, 0xBC	; 188
+ 46c:	22 e0       	ldi	r18, 0x02	; 2
+ 46e:	d2 07       	cpc	r29, r18
+ 470:	14 f4       	brge	.+4      	; 0x476 <__stack+0x17>
+ 472:	cd 28       	or	r12, r13
+ 474:	11 f4       	brne	.+4      	; 0x47a <__stack+0x1b>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:59
+      emergencyMode = true;
+ 476:	e0 92 64 00 	sts	0x0064, r14	; 0x800064 <emergencyMode>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:64
+    }
+  }
+
+  // --- State handling ---
+  if (emergencyMode) {
+ 47a:	80 91 64 00 	lds	r24, 0x0064	; 0x800064 <emergencyMode>
+ 47e:	88 23       	and	r24, r24
+ 480:	09 f4       	brne	.+2      	; 0x484 <__stack+0x25>
+ 482:	43 c0       	rjmp	.+134    	; 0x50a <__stack+0xab>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:66
+    // 🔴 Emergency Mode
+    digitalWrite(BUZZER, HIGH);
+ 484:	61 e0       	ldi	r22, 0x01	; 1
+ 486:	8b e0       	ldi	r24, 0x0B	; 11
+ 488:	4a de       	rcall	.-876    	; 0x11e <digitalWrite>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:67
+    blinkLED(LED_STROBE, 100); // Fast strobe
+ 48a:	84 e6       	ldi	r24, 0x64	; 100
+ 48c:	90 e0       	ldi	r25, 0x00	; 0
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:72
+  }
+  else if (analogValue >= SEMI_THRESHOLD && analogValue < FULL_THRESHOLD) {
+    // 🟠 Semi-Emergency Mode
+    digitalWrite(BUZZER, LOW);
+    blinkLED(LED_STROBE, 400); // Slow blink
+ 48e:	74 de       	rcall	.-792    	; 0x178 <blinkLED(int, int) [clone .constprop.1]>
+millis():
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:218
+}
+
+unsigned long millis()
+{
+  unsigned long m;
+  uint8_t oldSREG = SREG;
+ 490:	2f b7       	in	r18, 0x3f	; 63
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:222
+
+  // disable interrupts while we read timer0_millis or we might get an
+  // inconsistent value (e.g. in the middle of a write to timer0_millis)
+  cli();
+ 492:	f8 94       	cli
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:223
+  m = timer0_millis;
+ 494:	80 91 6b 00 	lds	r24, 0x006B	; 0x80006b <timer0_millis>
+ 498:	90 91 6c 00 	lds	r25, 0x006C	; 0x80006c <timer0_millis+0x1>
+ 49c:	a0 91 6d 00 	lds	r26, 0x006D	; 0x80006d <timer0_millis+0x2>
+ 4a0:	b0 91 6e 00 	lds	r27, 0x006E	; 0x80006e <timer0_millis+0x3>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:224
+  SREG = oldSREG;
+ 4a4:	2f bf       	out	0x3f, r18	; 63
+loop():
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:81
+    digitalWrite(BUZZER, LOW);
+    digitalWrite(LED_STROBE, LOW);
+  }
+
+  // 💚 Heartbeat LED
+  if (millis() - lastHeart > 1000) {
+ 4a6:	40 91 60 00 	lds	r20, 0x0060	; 0x800060 <__DATA_REGION_ORIGIN__>
+ 4aa:	50 91 61 00 	lds	r21, 0x0061	; 0x800061 <__DATA_REGION_ORIGIN__+0x1>
+ 4ae:	60 91 62 00 	lds	r22, 0x0062	; 0x800062 <__DATA_REGION_ORIGIN__+0x2>
+ 4b2:	70 91 63 00 	lds	r23, 0x0063	; 0x800063 <__DATA_REGION_ORIGIN__+0x3>
+ 4b6:	84 1b       	sub	r24, r20
+ 4b8:	95 0b       	sbc	r25, r21
+ 4ba:	a6 0b       	sbc	r26, r22
+ 4bc:	b7 0b       	sbc	r27, r23
+ 4be:	89 3e       	cpi	r24, 0xE9	; 233
+ 4c0:	93 40       	sbci	r25, 0x03	; 3
+ 4c2:	a1 05       	cpc	r26, r1
+ 4c4:	b1 05       	cpc	r27, r1
+ 4c6:	d8 f0       	brcs	.+54     	; 0x4fe <__stack+0x9f>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:82
+    digitalWrite(LED_HEART, !digitalRead(LED_HEART));
+ 4c8:	8c e0       	ldi	r24, 0x0C	; 12
+ 4ca:	01 de       	rcall	.-1022   	; 0xce <digitalRead>
+ 4cc:	61 e0       	ldi	r22, 0x01	; 1
+ 4ce:	89 2b       	or	r24, r25
+ 4d0:	09 f0       	breq	.+2      	; 0x4d4 <__stack+0x75>
+ 4d2:	60 e0       	ldi	r22, 0x00	; 0
+ 4d4:	8c e0       	ldi	r24, 0x0C	; 12
+ 4d6:	23 de       	rcall	.-954    	; 0x11e <digitalWrite>
+millis():
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:218
+}
+
+unsigned long millis()
+{
+  unsigned long m;
+  uint8_t oldSREG = SREG;
+ 4d8:	2f b7       	in	r18, 0x3f	; 63
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:222
+
+  // disable interrupts while we read timer0_millis or we might get an
+  // inconsistent value (e.g. in the middle of a write to timer0_millis)
+  cli();
+ 4da:	f8 94       	cli
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:223
+  m = timer0_millis;
+ 4dc:	80 91 6b 00 	lds	r24, 0x006B	; 0x80006b <timer0_millis>
+ 4e0:	90 91 6c 00 	lds	r25, 0x006C	; 0x80006c <timer0_millis+0x1>
+ 4e4:	a0 91 6d 00 	lds	r26, 0x006D	; 0x80006d <timer0_millis+0x2>
+ 4e8:	b0 91 6e 00 	lds	r27, 0x006E	; 0x80006e <timer0_millis+0x3>
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/wiring.c:224
+  SREG = oldSREG;
+ 4ec:	2f bf       	out	0x3f, r18	; 63
+loop():
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:83
+    lastHeart = millis();
+ 4ee:	80 93 60 00 	sts	0x0060, r24	; 0x800060 <__DATA_REGION_ORIGIN__>
+ 4f2:	90 93 61 00 	sts	0x0061, r25	; 0x800061 <__DATA_REGION_ORIGIN__+0x1>
+ 4f6:	a0 93 62 00 	sts	0x0062, r26	; 0x800062 <__DATA_REGION_ORIGIN__+0x2>
+ 4fa:	b0 93 63 00 	sts	0x0063, r27	; 0x800063 <__DATA_REGION_ORIGIN__+0x3>
+main():
+C:\Users\Electronic\AppData\Local\Arduino15\packages\MiniCore\hardware\avr\3.1.1\cores\MCUdude_corefiles/main.cpp:47
+ 4fe:	01 15       	cp	r16, r1
+ 500:	11 05       	cpc	r17, r1
+ 502:	09 f4       	brne	.+2      	; 0x506 <__stack+0xa7>
+ 504:	9f cf       	rjmp	.-194    	; 0x444 <__LOCK_REGION_LENGTH__+0x44>
+ 506:	7c dd       	rcall	.-1288   	; 0x0 <__vectors>
+ 508:	9d cf       	rjmp	.-198    	; 0x444 <__LOCK_REGION_LENGTH__+0x44>
+loop():
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:69
+  if (emergencyMode) {
+    // 🔴 Emergency Mode
+    digitalWrite(BUZZER, HIGH);
+    blinkLED(LED_STROBE, 100); // Fast strobe
+  }
+  else if (analogValue >= SEMI_THRESHOLD && analogValue < FULL_THRESHOLD) {
+ 50a:	c4 5f       	subi	r28, 0xF4	; 244
+ 50c:	d1 40       	sbci	r29, 0x01	; 1
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:71
+    // 🟠 Semi-Emergency Mode
+    digitalWrite(BUZZER, LOW);
+ 50e:	60 e0       	ldi	r22, 0x00	; 0
+ 510:	8b e0       	ldi	r24, 0x0B	; 11
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:69
+  if (emergencyMode) {
+    // 🔴 Emergency Mode
+    digitalWrite(BUZZER, HIGH);
+    blinkLED(LED_STROBE, 100); // Fast strobe
+  }
+  else if (analogValue >= SEMI_THRESHOLD && analogValue < FULL_THRESHOLD) {
+ 512:	c8 3c       	cpi	r28, 0xC8	; 200
+ 514:	d1 05       	cpc	r29, r1
+ 516:	20 f4       	brcc	.+8      	; 0x520 <__stack+0xc1>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:71
+    // 🟠 Semi-Emergency Mode
+    digitalWrite(BUZZER, LOW);
+ 518:	02 de       	rcall	.-1020   	; 0x11e <digitalWrite>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:72
+    blinkLED(LED_STROBE, 400); // Slow blink
+ 51a:	80 e9       	ldi	r24, 0x90	; 144
+ 51c:	91 e0       	ldi	r25, 0x01	; 1
+ 51e:	b7 cf       	rjmp	.-146    	; 0x48e <__stack+0x2f>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:76
+  }
+  else {
+    // 🟢 Normal Mode
+    digitalWrite(BUZZER, LOW);
+ 520:	fe dd       	rcall	.-1028   	; 0x11e <digitalWrite>
+C:\Users\Electronic\Desktop\Gas detector\sketch_oct11a/sketch_oct11a.ino:77
+    digitalWrite(LED_STROBE, LOW);
+ 522:	60 e0       	ldi	r22, 0x00	; 0
+ 524:	84 e0       	ldi	r24, 0x04	; 4
+ 526:	fb dd       	rcall	.-1034   	; 0x11e <digitalWrite>
+ 528:	b3 cf       	rjmp	.-154    	; 0x490 <__stack+0x31>
+
+0000052a <_exit>:
+exit():
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr4/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2278
+ 52a:	f8 94       	cli
+
+0000052c <__stop_program>:
+__stop_program():
+/home/jenkins-mingw32/workspace/avr-gcc-staging/label/Ubuntu14.04x64-mingw32/gcc-build/avr/avr4/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2280
+ 52c:	ff cf       	rjmp	.-2      	; 0x52c <__stop_program>
