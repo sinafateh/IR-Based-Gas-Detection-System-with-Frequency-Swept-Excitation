@@ -1,131 +1,121 @@
-# سامانهٔ تشخیص گاز و دود با ATmega8
+# ATmega8 Gas and Smoke Detection System
 
-پروژه‌ای آموزشی و متن‌باز برای ساخت سامانهٔ هشدار گاز/دود با میکروکنترلر **ATmega8**. مخزن شامل چند نسخهٔ برنامه است: نمونهٔ آزمایشگاهی تحریک مادون‌قرمز با جاروب فرکانس، و نسخه‌های مبتنی بر سنسور آنالوگ/دیجیتال MQ با هشدارهای چندسطحی، بیزر و LED. گزارش فارسی پروژه نیز در فایل [`Gas_Detector_Project_Report.pdf`](Gas_Detector_Project_Report.pdf) قرار دارد.
+An educational, open-source project for building gas/smoke alarm prototypes with an **ATmega8** microcontroller. The repository contains several independent sketches: an infrared (IR) sensing experiment with frequency-swept excitation, and MQ sensor versions with multi-level alarms, LEDs, and buzzers. The original Persian project report is available in [`Gas_Detector_Project_Report.pdf`](Gas_Detector_Project_Report.pdf).
 
-> **توجه ایمنی:** این پروژه نمونهٔ آموزشی و آزمایشگاهی است و برای حفاظت از جان یا مال تأییدیهٔ ایمنی ندارد. از آن به‌عنوان سامانهٔ اعلام حریق یا نشت گازِ اصلی استفاده نکنید؛ برای حفاظت واقعی از تجهیزات استاندارد و تأییدشده استفاده کنید.
+> **Safety notice:** This is an educational and experimental project. It is not certified for life or property protection. Do not use it as a primary fire or gas alarm. Use certified safety equipment for real-world protection.
 
-## قابلیت‌ها
+## Features
 
-- اجرای برنامه روی ATmega8 با Arduino IDE و هستهٔ MiniCore.
-- نمونهٔ تحریک IR با Timer1 و پیمایش چند فرکانس، خواندن حسگر آنالوگ و گزارش سطح نسبی دود از طریق Serial.
-- نسخه‌های MQ با حالت عادی، هشدار میانی و اضطراری.
-- نمایش وضعیت با LED ضربان، چشمک هشدار و الگوی فلاشر اضطراری.
-- پشتیبانی از بیزر فعال و غیرفعال در نسخه‌های مربوطه.
-- نسخهٔ دارای فیلتر نرم و تشخیص خطای احتمالی حسگر.
-- ورودی آزمایش برای شبیه‌سازی آستانهٔ هشدار در برخی نسخه‌ها.
+- ATmega8 support through Arduino IDE and the MiniCore core.
+- An IR excitation experiment that uses Timer1 to sweep through several frequencies, reads an analog sensor, and reports a relative smoke-signal level over Serial.
+- MQ-based sketches with normal, warning, and emergency states.
+- Status indication using a heartbeat LED, warning blink, and emergency strobe pattern.
+- Active and passive buzzer support in the applicable sketches.
+- A variant with exponential moving average (EMA) filtering and low-sensor-reading fault detection.
+- Test-input behavior for simulating alarm thresholds in some variants.
 
-## ساختار مخزن
+## Repository layout
 
-| مسیر | کاربرد |
+| Path | Description |
 |---|---|
-| `gas_detector_watchdogtimer/gas_detector_watchdogtimer.ino` | نمونهٔ جاروب فرکانس IR؛ خروجی سریال سطح نسبی سیگنال/دود را گزارش می‌کند. با وجود نام پوشه، این برنامه رجیستر Watchdog را پیکربندی نمی‌کند. |
-| `gas_detector/gas_detector.ino` | نسخهٔ سادهٔ هشدار MQ با ورودی آنالوگ/دیجیتال، LED، بیزر و ورودی تست. |
-| `gas_detector_passivebuzzer/gas_detector_passivebuzzer.ino` | نسخهٔ MQ با بیزر فعال برای هشدار میانی و بیزر پسیو با تغییر فرکانس برای هشدار اضطراری. |
-| `gas_detector_sensor_fault/gas_detector_sensor_fault.ino` | نسخهٔ MQ با فیلتر EMA و تشخیص مقدار بسیار پایین/خطای احتمالی حسگر. |
-| `Gas_Detector_Project_Report.pdf` | گزارش فارسی شامل معرفی، منطق هشدار، اتصالات و کد نمونه. |
-| `gas_detector/build/MiniCore.avr.8/` | خروجی‌های build موجود در مخزن؛ برای ویرایش، فایل‌های `.ino` مرجع هستند. |
+| `gas_detector_watchdogtimer/gas_detector_watchdogtimer.ino` | IR frequency-sweep example. It reports a relative signal/smoke level over Serial. Despite the directory name, this sketch does not configure the hardware Watchdog timer. |
+| `gas_detector/gas_detector.ino` | Basic MQ alarm with analog/digital inputs, LED, buzzer, and test input. |
+| `gas_detector_passivebuzzer/gas_detector_passivebuzzer.ino` | MQ variant using an active buzzer for the warning state and a frequency-swept passive buzzer for emergency alerts. |
+| `gas_detector_sensor_fault/gas_detector_sensor_fault.ino` | MQ variant with EMA filtering and detection of a very low reading that may indicate a sensor fault. |
+| `Gas_Detector_Project_Report.pdf` | Persian report covering the project, alarm logic, connections, and a sample sketch. |
+| `gas_detector/build/MiniCore.avr.8/` | Build outputs currently included in the repository. The `.ino` files are the editable source files. |
 
-هر پوشهٔ برنامه را جداگانه در Arduino IDE باز کنید. فایل‌های `.ino` این مخزن چند `setup()` و `loop()` مستقل دارند و نباید هم‌زمان در یک پروژه کامپایل شوند.
+Open and build one sketch folder at a time. The `.ino` files are separate programs with their own `setup()` and `loop()` functions; do not compile them together as one Arduino sketch.
 
-## قطعات موردنیاز
+## Required components
 
-برای نسخهٔ MQ:
+For an MQ-based variant:
 
-- برد مبتنی بر ATmega8 و تغذیهٔ پایدار مناسب آن.
-- ماژول حسگر MQ دارای خروجی آنالوگ و در صورت نیاز خروجی دیجیتال.
-- LEDهای هشدار و مقاومت محدودکنندهٔ جریان.
-- بیزر فعال و/یا پسیو، مطابق نسخهٔ انتخابی.
-- دکمهٔ تست برای نسخه‌هایی که این ورودی را پیاده‌سازی کرده‌اند.
-- سیم‌های اتصال و بردبورد یا PCB.
+- An ATmega8-based board and a stable, suitable power supply.
+- An MQ sensor module with an analog output and, if needed, a digital output.
+- Indicator LEDs and current-limiting resistors.
+- An active and/or passive buzzer, depending on the selected sketch.
+- A test button for variants that implement a test input.
+- Jumper wires and a breadboard or PCB.
 
-برای نمونهٔ IR علاوه بر ATmega8، به LED مادون‌قرمز، مدار راه‌انداز متناسب با جریان LED و حسگر نوری/گیرندهٔ آنالوگ نیاز است. پایهٔ LED باید با خروجی OC1A تایمر ۱ روی برد انتخابی سازگار باشد.
+For the IR experiment, you will also need an infrared LED, a driver suited to the LED current, and an optical sensor/receiver with an analog output. The LED output must match the Timer1 OC1A pin mapping for your selected board.
 
-## نقشهٔ پایه‌ها
+## Pin mapping
 
-### نسخهٔ MQ با بیزر پسیو و تشخیص خطا
+### MQ variant with passive buzzer and fault detection
 
-| سیگنال | پایهٔ Arduino در کد | پایهٔ ATmega8 | توضیح |
+| Signal | Arduino pin in code | ATmega8 pin | Description |
 |---|---:|---|---|
-| `LED_STROBE` | D4 | PD4 | LED هشدار؛ در اضطرار الگوی سه فلاشی دارد. مقاومت سری فراموش نشود. |
-| `LED_HEART` | D12 | PB4 | LED وضعیت/ضربان. |
-| `BUZZER_ACTIVE` | D11 | PB3 | بیزر فعال برای حالت میانی. |
-| `BUZZER_PASSIVE` | D2 | PD2 | بیزر پسیو؛ در اضطرار با `tone()` استفاده می‌شود. |
-| `SENSOR_ANALOG` | A0 | PC0 / ADC0 | خروجی آنالوگ ماژول MQ. |
-| `SENSOR_DIGITAL` | A3 | PC3 | خروجی دیجیتال ماژول؛ در کد LOW به معنی فعال‌شدن هشدار است. |
+| `LED_STROBE` | D4 | PD4 | Warning LED; uses a three-flash pattern during emergency. Add a series resistor. |
+| `LED_HEART` | D12 | PB4 | Status/heartbeat LED. |
+| `BUZZER_ACTIVE` | D11 | PB3 | Active buzzer for the warning state. |
+| `BUZZER_PASSIVE` | D2 | PD2 | Passive buzzer driven with `tone()` during emergency. |
+| `SENSOR_ANALOG` | A0 | PC0 / ADC0 | Analog output from the MQ module. |
+| `SENSOR_DIGITAL` | A3 | PC3 | Digital output from the module; LOW activates the alarm in the sketch. |
 
-در نسخهٔ ساده، تعریف پایه‌ها کمی متفاوت است: `LED_STROBE=D4`، `LED_HEART=D12`، `BUZZER=D11`، ورودی آنالوگ `A0` و ورودی دیجیتال `A3` است. پیش از سیم‌کشی، تعریف‌های ابتدای همان فایل انتخابی را بررسی کنید.
+The basic sketch has a slightly different set of definitions: `LED_STROBE=D4`, `LED_HEART=D12`, `BUZZER=D11`, analog input `A0`, and digital input `A3`. Check the pin definitions at the top of the exact sketch you plan to use before wiring it.
 
-**ورودی تست با خروجی آنالوگ مشترک است:** در نسخه‌های مبتنی بر MQ، دکمهٔ تست روی A0 قرار گرفته یا مقدار بالای A0 به‌عنوان تست تفسیر می‌شود. این طراحی می‌تواند با سیگنال واقعی حسگر تداخل داشته باشد. هنگام اتصال، شماتیک و کد نسخهٔ انتخابی را با هم تطبیق دهید و از اعمال ولتاژ خارج از محدودهٔ مجاز ADC خودداری کنید.
+**The test input shares the analog sensor input:** In MQ variants, the test button is assigned to A0 or a high A0 reading is interpreted as a test. This can interfere with the real sensor signal. Check the selected sketch and your wiring together, and never apply a voltage outside the ADC's permitted range.
 
-### نمونهٔ IR
+### IR experiment
 
-- `irPin = 9`: خروجی تحریک؛ در ATmega8 معمولاً به OC1A/PB1 نگاشت می‌شود، اما نگاشت Arduino را با تنظیمات MiniCore و برد خود بررسی کنید.
-- `sensorPin = A0`: ورودی آنالوگ حسگر.
-- خروجی Serial با سرعت `115200` baud.
+- `irPin = 9`: excitation output, commonly mapped to OC1A/PB1 on ATmega8 boards. Confirm the Arduino pin mapping for your MiniCore configuration and hardware.
+- `sensorPin = A0`: analog sensor input.
+- Serial output baud rate: `115200`.
 
-## منطق هشدار در نسخه‌های MQ
+## MQ alarm behavior
 
-در نسخه‌های MQ، آستانه‌های پیش‌فرض در کد چنین تعریف شده‌اند:
+The default thresholds in the MQ sketches are:
 
-| شرط | رفتار معمول |
+| Condition | Typical behavior |
 |---|---|
-| مقدار آنالوگ کمتر از `500` | حالت عادی؛ LED هشدار و بیزر خاموش هستند. |
-| `500` تا کمتر از `700` | حالت میانی؛ LED هشدار آهسته چشمک می‌زند. نسخهٔ بیزر پسیو، بیزر فعال را نیز هماهنگ چشمک می‌زند. |
-| `700` یا بیشتر، یا ورودی دیجیتال LOW | اضطرار؛ فلاشر سریع و الگوی صوتی اضطراری در نسخه‌های دارای بیزر پسیو. |
-| کمتر از `30` در نسخهٔ تشخیص خطا | پس از چند نمونهٔ متوالی وارد وضعیت خطای حسگر می‌شود و LED ضربان الگوی جداگانه نشان می‌دهد. |
+| Analog reading below `500` | Normal state; warning LED and buzzer are off. |
+| `500` through below `700` | Warning state; the warning LED blinks slowly. The passive-buzzer variant also blinks its active buzzer in sync. |
+| `700` or above, or digital input LOW | Emergency state; a strobe pattern and, in passive-buzzer variants, an emergency sound pattern are used. |
+| Below `30` in the fault-detection variant | After several consecutive low samples, the sketch enters a sensor-fault state and displays a separate heartbeat LED pattern. |
 
-در بعضی نسخه‌ها وضعیت اضطراری تا ریست میکروکنترلر باقی می‌ماند. نسخهٔ `gas_detector_sensor_fault` منطق جداگانه‌ای برای خطای حسگر دارد؛ رفتار دقیق هر نسخه را در فایل خودش بخوانید. آستانه‌ها خام هستند و برای حسگر، ولتاژ، ماژول و محیط شما باید کالیبره شوند.
+Some sketches latch the emergency state until the microcontroller is reset. The `gas_detector_sensor_fault` variant has additional sensor-fault handling; inspect that sketch for its exact behavior. These thresholds are raw starting values and must be calibrated for the specific sensor, module, supply, and environment.
 
-## آماده‌سازی و آپلود
+## Setup and upload
 
-1. Arduino IDE را نصب کنید و هستهٔ **MiniCore** را از Boards Manager اضافه کنید.
-2. پوشهٔ نسخهٔ موردنظر را باز کنید؛ برای نمونهٔ IR فایل `gas_detector_watchdogtimer.ino` و برای نسخهٔ تشخیص خطای MQ فایل `gas_detector_sensor_fault.ino` را انتخاب کنید.
-3. در منوی Board، ATmega8 و تنظیمات واقعی برد را انتخاب کنید: فرکانس کلاک، منبع کلاک، ولتاژ و گزینه‌های بوت‌لودر باید با مدار شما سازگار باشند.
-4. در صورت نیاز، Bootloader/Fuseها را با پروگرامر مناسب تنظیم کنید. تنظیم Fuse اشتباه می‌تواند مانع اجرای میکروکنترلر شود؛ تنظیمات را از روی سخت‌افزار خود انتخاب کنید.
-5. پایه‌ها و ولتاژها را طبق نسخهٔ انتخاب‌شده سیم‌کشی کنید. زمین سنسور، میکروکنترلر و مدار خروجی باید مرجع مشترک داشته باشند.
-6. Verify را اجرا کنید و سپس با روش برنامه‌ریزی مناسب برد، برنامه را آپلود کنید.
-7. برای نمونهٔ IR، Serial Monitor را روی `115200` baud بگذارید.
+1. Install Arduino IDE and add the **MiniCore** core through Boards Manager.
+2. Open the folder for the sketch you want. For example, use `gas_detector_watchdogtimer.ino` for the IR experiment or `gas_detector_sensor_fault.ino` for the MQ fault-detection variant.
+3. In the Board menu, select ATmega8 and configure the clock frequency, clock source, voltage, and bootloader options to match your hardware.
+4. If required, configure the bootloader/fuses with a suitable programmer. Incorrect fuse settings can prevent the microcontroller from running; choose settings for your actual hardware.
+5. Wire the selected variant according to its pin definitions. The sensor, microcontroller, and output circuit should share a common ground reference.
+6. Run Verify, then upload using the programming method appropriate for your board.
+7. For the IR experiment, set the Serial Monitor to `115200` baud.
 
-این مخزن یک فایل تنظیمات یکنواخت برای تمام نسخه‌ها ندارد. فایل‌های باینری موجود در `build/` نیز فقط خروجی‌های از پیش تولیدشده‌اند و ممکن است با تنظیمات فعلی IDE یا نسخهٔ سورس یکسان نباشند.
+There is no single board configuration shared by all variants. The binary files in `build/` are pre-existing outputs and may not match your current IDE settings or source revision.
 
-## نکتهٔ مهم دربارهٔ فرکانس نمونهٔ IR
+## Important: IR frequency calculation
 
-کد جاروب IR مقدار `OCR1A` را با فرض کلاک **۱۶ مگاهرتز** محاسبه می‌کند:
+The IR sweep sketch calculates `OCR1A` using a hard-coded **16 MHz** clock:
 
 ```cpp
 OCR1A = (16000000 / (2 * freq));
 ```
 
-اما نام فایل خروجی build موجود (`...atmega8_8000000L...`) به تنظیم ۸ مگاهرتز اشاره می‌کند. در ATmega8، فرکانس خروجی Timer1 به کلاک واقعی CPU وابسته است؛ بنابراین با کلاک ۸ مگاهرتز، فرکانس تولیدشده با فرمول فعلی تقریباً نصف مقدار چاپ‌شده/درخواستی خواهد بود. برای خروجی درست، کلاک را با فرض کد هماهنگ کنید یا صورت فرمول را بر اساس `F_CPU` تنظیم کنید و فرکانس واقعی را با ابزار اندازه‌گیری بررسی کنید.
+However, the included build artifact name (`...atmega8_8000000L...`) indicates an 8 MHz build setting. On the ATmega8, Timer1's output frequency depends on the actual CPU clock. At 8 MHz, the current formula produces approximately half the requested frequency. To obtain the intended output, match the clock to the formula or update the formula to use `F_CPU`, then verify the actual frequency with suitable measurement equipment.
 
-این نمونه مقدار سیگنال نسبی را به درصدی محدودشده بین صفر و صد تبدیل می‌کند؛ این درصد به‌تنهایی اندازه‌گیری کالیبره‌شدهٔ غلظت دود یا گاز نیست. همچنین استفاده از Timer1 برای تولید تحریک، محدودیت‌هایی برای استفادهٔ هم‌زمان از قابلیت‌های دیگر همان تایمر ایجاد می‌کند.
+The IR sketch converts a relative signal value into a percentage clamped between zero and one hundred. This is not a calibrated smoke or gas concentration measurement. Using Timer1 for excitation also limits simultaneous use of other features that depend on that timer.
 
-## کالیبراسیون و محدودیت‌ها
+## Calibration and limitations
 
-- ماژول‌های MQ به گرم‌شدن اولیه و کالیبراسیون متناسب با مدل حسگر و گاز هدف نیاز دارند؛ عدد ADC به‌تنهایی واحد ppm نیست.
-- آستانه‌های `500`، `700` و `30` صرفاً مقادیر اولیهٔ کد هستند و مقدار استاندارد یا ایمنی محسوب نمی‌شوند.
-- خروجی دیجیتال ماژول معمولاً با پتانسیومتر روی برد تنظیم می‌شود؛ سطح فعال HIGH/LOW را روی ماژول واقعی بررسی کنید.
-- در مدار واقعی برای راه‌اندازی بارهای پرجریان از درایور مناسب استفاده کنید؛ پایهٔ میکروکنترلر را مستقیماً به بار خارج از مشخصات وصل نکنید.
-- رفتار نهایی را در محیط کنترل‌شده و با تجهیزات اندازه‌گیری مناسب ارزیابی کنید.
+- MQ modules require initial warm-up and calibration appropriate to the sensor model and target gas. An ADC reading alone is not a ppm value.
+- The `500`, `700`, and `30` thresholds are initial code values, not standardized or safety-rated limits.
+- The module's digital output is often adjusted with an onboard potentiometer. Confirm whether the actual module's active level is HIGH or LOW.
+- Use a suitable driver for higher-current loads in a real circuit. Do not connect loads directly to a microcontroller pin beyond its ratings.
+- Evaluate behavior in a controlled environment with appropriate measurement equipment.
 
-## گزارش پروژه
+## Project report
 
-گزارش فارسی در [`Gas_Detector_Project_Report.pdf`](Gas_Detector_Project_Report.pdf) قرار دارد. اطلاعات گزارش، به‌ویژه شمارهٔ پایه‌ها، را با فایل برنامه‌ای که استفاده می‌کنید تطبیق دهید؛ چند نسخهٔ متفاوت در مخزن وجود دارد.
+The original Persian report is included at [`Gas_Detector_Project_Report.pdf`](Gas_Detector_Project_Report.pdf). Cross-check its pin numbers against the sketch you use because the repository contains multiple variants.
 
-## مشارکت
+## Contributing
 
-برای پیشنهاد اصلاح یا افزودن نسخهٔ جدید، یک issue باز کنید یا pull request بفرستید. لطفاً در تغییرات خود مدل دقیق ATmega8، فرکانس کلاک، نوع حسگر و نسخهٔ برنامه را ذکر کنید تا نتیجه قابل بازتولید باشد.
+Open an issue or submit a pull request to suggest a correction or add a variant. Include the exact ATmega8 model, clock frequency, sensor type, and sketch variant so others can reproduce the result.
 
-## مجوز
+## License
 
-این پروژه تحت مجوز MIT منتشر شده است. متن کامل مجوز در فایل [`LICENSE`](LICENSE) آمده است.
-
----
-
-## English overview
-
-An educational ATmega8 project containing two related prototypes: an MQ-based gas/smoke alarm with multiple warning states, and an IR sensing experiment that sweeps Timer1 output frequencies and reports a relative signal level over Serial. Open the sketch you want from its own folder; the sketches are independent programs and must be built separately. The Persian project report is included as `Gas_Detector_Project_Report.pdf`.
-
-Use Arduino IDE with MiniCore and select the ATmega8 clock settings that match your hardware. The IR sketch currently calculates Timer1 compare values with a hard-coded 16 MHz clock, while the checked-in build artifact name indicates 8 MHz; at 8 MHz the generated frequency is approximately half the requested value. Confirm the actual output with a frequency counter or oscilloscope and adapt the formula to `F_CPU` when needed. MQ thresholds are uncalibrated ADC values, and the reported IR percentage is not a certified gas or smoke concentration measurement.
-
-This repository is for education and experimentation. It is not a certified life-safety device. The project is distributed under the MIT License; see [`LICENSE`](LICENSE).
+This project is distributed under the MIT License. See [`LICENSE`](LICENSE) for the full text.
